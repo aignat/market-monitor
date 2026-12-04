@@ -1,46 +1,208 @@
 {
-  "timestamp": "2026-12-04T15:51:59.990916",
+  "timestamp": "2026-12-04T22:46:04.853008",
   "stocks": [
     {
-      "symbol": "EAIRO249YW1FZP5",
-      "name": "Electro-Alfa International S.A.",
-      "price": "15.1800",
-      "variation": "04.12.2026 17:36"
-    },
-    {
-      "symbol": "SNPROSNPPACNOR9",
-      "name": "OMV PETROM S.A.",
-      "price": "1.3380",
-      "variation": "04.12.2026 17:36"
+      "symbol": "CFHROM2TZIHW2M4",
+      "name": "CRIS-TIM FAMILY HOLDING S.A.",
+      "price": "41.0500",
+      "variation": "04.12.2026 17:59"
     },
     {
       "symbol": "BRDROBRDBACNOR2",
       "name": "BRD - GROUPE SOCIETE GENERALE S.A.",
-      "price": "30.4000",
-      "variation": "04.12.2026 17:36"
+      "price": "30.5000",
+      "variation": "04.12.2026 17:59"
     },
     {
-      "symbol": "SNGROSNGNACNOR3",
-      "name": "S.N.G.N. ROMGAZ S.A.",
-      "price": "18.2200",
-      "variation": "04.12.2026 17:36"
+      "symbol": "TLVROTLVAACNOR1",
+      "name": "BANCA TRANSILVANIA S.A.",
+      "price": "36.8000",
+      "variation": "04.12.2026 17:58"
+    },
+    {
+      "symbol": "SNPROSNPPACNOR9",
+      "name": "OMV PETROM S.A.",
+      "price": "1.3370",
+      "variation": "04.12.2026 17:58"
+    },
+    {
+      "symbol": "SAFERO0MDTLNZV25",
+      "name": "SAFETECH INNOVATIONS S.A.",
+      "price": "0.8940",
+      "variation": "04.12.2026 17:57"
     },
     {
       "symbol": "MROMEDLACNOR6",
       "name": "Med Life S.A.",
-      "price": "9.2400",
-      "variation": "04.12.2026 17:36"
+      "price": "9.3200",
+      "variation": "04.12.2026 17:56"
+    },
+    {
+      "symbol": "RRCROPTRMACNOR5",
+      "name": "ROMPETROL RAFINARE S.A.",
+      "price": "0.6200",
+      "variation": "04.12.2026 17:56"
+    },
+    {
+      "symbol": "TGNROTGNTACNOR8",
+      "name": "S.N.T.G.N. TRANSGAZ S.A.",
+      "price": "84.0000",
+      "variation": "04.12.2026 17:51"
+    },
+    {
+      "symbol": "SNNROSNNEACNOR8",
+      "name": "S.N. NUCLEARELECTRICA S.A.",
+      "price": "58.5000",
+      "variation": "04.12.2026 17:51"
+    },
+    {
+      "symbol": "H2ORO4Q0Z5RO1B6",
+      "name": "SOCIETATEA DE PRODUCERE A ENERGIEI ELECTRICE IN HIDROCENTRALE  HIDROELECTRICA S.A.",
+      "price": "190.6000",
+      "variation": "04.12.2026 17:51"
+    },
+    {
+      "symbol": "BRKROBRKOACNOR0",
+      "name": "SSIF BRK FINANCIAL GROUP SA",
+      "price": "0.1485",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "EBSAT0000652011",
+      "name": "Erste Group Bank AG",
+      "price": "582.0000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "SNGROSNGNACNOR3",
+      "name": "S.N.G.N. ROMGAZ S.A.",
+      "price": "18.2800",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "PPLROPRLAACNOR7",
+      "name": "PROMATERIS S.A.",
+      "price": "8.9000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "TRPROTRPLACNOR7",
+      "name": "TERAPLAST SA",
+      "price": "0.3580",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "TTSROYCRRK66RD8",
+      "name": "TTS (TRANSPORT TRADE SERVICES) S.A.",
+      "price": "8.0200",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "ELROELECACNOR5",
+      "name": "SOCIETATEA ENERGETICA ELECTRICA S.A.",
+      "price": "53.0000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "TRANSIROSIFCACNOR8",
+      "name": "TRANSILVANIA INVESTMENTS ALLIANCE S.A.",
+      "price": "0.7020",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "NAPORONAPOACNOR0",
+      "name": "SOCIETATEA DE CONSTRUCTII NAPOCA SA",
+      "price": "2.2800",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "BVBROBVBAACNOR0",
+      "name": "BURSA DE VALORI BUCURESTI SA",
+      "price": "82.4000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "EVERROSIFBACNOR0",
+      "name": "EVERGENT INVESTMENTS S.A.",
+      "price": "3.5900",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "ONEROJ8YZPDHWW8",
+      "name": "ONE UNITED PROPERTIES",
+      "price": "32.2000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "EAIRO249YW1FZP5",
+      "name": "Electro-Alfa International S.A.",
+      "price": "15.6400",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "IARVROIARVACNOR1",
+      "name": "IAR SA Brasov",
+      "price": "29.0000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "DIGINL0012294474",
+      "name": "Digi Communications N.V.",
+      "price": "57.9000",
+      "variation": "04.12.2026 17:50"
+    },
+    {
+      "symbol": "PECY0200900914",
+      "name": "Premier Energy PLC",
+      "price": "52.2000",
+      "variation": "04.12.2026 17:44"
+    },
+    {
+      "symbol": "BNETROBNETACNOR1",
+      "name": "BITTNET SYSTEMS SA",
+      "price": "0.1040",
+      "variation": "04.12.2026 17:43"
+    },
+    {
+      "symbol": "TELROTSELACNOR9",
+      "name": "C.N.T.E.E. TRANSELECTRICA",
+      "price": "100.4000",
+      "variation": "04.12.2026 17:43"
+    },
+    {
+      "symbol": "COTEROCOTEACNOR7",
+      "name": "CONPET SA",
+      "price": "75.0000",
+      "variation": "04.12.2026 17:42"
+    },
+    {
+      "symbol": "FPROFPTAACNOR5",
+      "name": "FONDUL PROPRIETATEA",
+      "price": "0.5670",
+      "variation": "04.12.2026 17:41"
+    },
+    {
+      "symbol": "OILROOILTACNOR9",
+      "name": "OIL TERMINAL S.A.",
+      "price": "0.1310",
+      "variation": "04.12.2026 17:41"
+    },
+    {
+      "symbol": "AQRO7066ZEA1R9",
+      "name": "AQUILA PART PROD COM",
+      "price": "1.5650",
+      "variation": "04.12.2026 17:39"
+    },
+    {
+      "symbol": "RPHROIAFRACNOR4",
+      "name": "ROPHARMA SA",
+      "price": "0.2380",
+      "variation": "04.12.2026 17:37"
     },
     {
       "symbol": "ARSROAEROACNOR5",
       "name": "AEROSTAR S.A.",
       "price": "18.8500",
-      "variation": "04.12.2026 17:36"
-    },
-    {
-      "symbol": "TLVROTLVAACNOR1",
-      "name": "BANCA TRANSILVANIA S.A.",
-      "price": "36.7200",
       "variation": "04.12.2026 17:36"
     },
     {
@@ -50,33 +212,9 @@
       "variation": "04.12.2026 17:36"
     },
     {
-      "symbol": "SAFERO0MDTLNZV25",
-      "name": "SAFETECH INNOVATIONS S.A.",
-      "price": "0.8940",
-      "variation": "04.12.2026 17:36"
-    },
-    {
-      "symbol": "SNNROSNNEACNOR8",
-      "name": "S.N. NUCLEARELECTRICA S.A.",
-      "price": "57.9000",
-      "variation": "04.12.2026 17:35"
-    },
-    {
       "symbol": "TRIPROE1N5GQPH38",
       "name": "CHRISTIAN '76 TOUR S.A.",
       "price": "1.3800",
-      "variation": "04.12.2026 17:35"
-    },
-    {
-      "symbol": "RRCROPTRMACNOR5",
-      "name": "ROMPETROL RAFINARE S.A.",
-      "price": "0.6150",
-      "variation": "04.12.2026 17:35"
-    },
-    {
-      "symbol": "CFHROM2TZIHW2M4",
-      "name": "CRIS-TIM FAMILY HOLDING S.A.",
-      "price": "41.0500",
       "variation": "04.12.2026 17:35"
     },
     {
@@ -84,30 +222,6 @@
       "name": "SPHERA FRANCHISE GROUP",
       "price": "31.8000",
       "variation": "04.12.2026 17:34"
-    },
-    {
-      "symbol": "TELROTSELACNOR9",
-      "name": "C.N.T.E.E. TRANSELECTRICA",
-      "price": "99.8000",
-      "variation": "04.12.2026 17:34"
-    },
-    {
-      "symbol": "EBSAT0000652011",
-      "name": "Erste Group Bank AG",
-      "price": "582.0000",
-      "variation": "04.12.2026 17:33"
-    },
-    {
-      "symbol": "TRPROTRPLACNOR7",
-      "name": "TERAPLAST SA",
-      "price": "0.3580",
-      "variation": "04.12.2026 17:33"
-    },
-    {
-      "symbol": "AQRO7066ZEA1R9",
-      "name": "AQUILA PART PROD COM",
-      "price": "1.5500",
-      "variation": "04.12.2026 17:33"
     },
     {
       "symbol": "ATBROATBIACNOR9",
@@ -122,30 +236,6 @@
       "variation": "04.12.2026 17:32"
     },
     {
-      "symbol": "ELROELECACNOR5",
-      "name": "SOCIETATEA ENERGETICA ELECTRICA S.A.",
-      "price": "53.0000",
-      "variation": "04.12.2026 17:31"
-    },
-    {
-      "symbol": "RPHROIAFRACNOR4",
-      "name": "ROPHARMA SA",
-      "price": "0.2360",
-      "variation": "04.12.2026 17:31"
-    },
-    {
-      "symbol": "ONEROJ8YZPDHWW8",
-      "name": "ONE UNITED PROPERTIES",
-      "price": "32.3000",
-      "variation": "04.12.2026 17:30"
-    },
-    {
-      "symbol": "H2ORO4Q0Z5RO1B6",
-      "name": "SOCIETATEA DE PRODUCERE A ENERGIEI ELECTRICE IN HIDROCENTRALE  HIDROELECTRICA S.A.",
-      "price": "188.6000",
-      "variation": "04.12.2026 17:28"
-    },
-    {
       "symbol": "STZROSTZOACNOR8",
       "name": "SINTEZA S.A.",
       "price": "0.3100",
@@ -158,21 +248,9 @@
       "variation": "04.12.2026 17:27"
     },
     {
-      "symbol": "PECY0200900914",
-      "name": "Premier Energy PLC",
-      "price": "52.2000",
-      "variation": "04.12.2026 17:26"
-    },
-    {
       "symbol": "AAGROAAGEACNOR7",
       "name": "S.C AAGES S.A.",
       "price": "3.9500",
-      "variation": "04.12.2026 17:25"
-    },
-    {
-      "symbol": "TTSROYCRRK66RD8",
-      "name": "TTS (TRANSPORT TRADE SERVICES) S.A.",
-      "price": "8.0000",
       "variation": "04.12.2026 17:25"
     },
     {
@@ -188,34 +266,10 @@
       "variation": "04.12.2026 17:20"
     },
     {
-      "symbol": "DIGINL0012294474",
-      "name": "Digi Communications N.V.",
-      "price": "57.9000",
-      "variation": "04.12.2026 17:20"
-    },
-    {
-      "symbol": "TRANSIROSIFCACNOR8",
-      "name": "TRANSILVANIA INVESTMENTS ALLIANCE S.A.",
-      "price": "0.7020",
-      "variation": "04.12.2026 17:17"
-    },
-    {
       "symbol": "UAMROUAMTACNOR1",
       "name": "UAMT S.A.",
       "price": "0.2580",
       "variation": "04.12.2026 17:16"
-    },
-    {
-      "symbol": "FPROFPTAACNOR5",
-      "name": "FONDUL PROPRIETATEA",
-      "price": "0.5670",
-      "variation": "04.12.2026 17:15"
-    },
-    {
-      "symbol": "BRKROBRKOACNOR0",
-      "name": "SSIF BRK FINANCIAL GROUP SA",
-      "price": "0.1485",
-      "variation": "04.12.2026 17:14"
     },
     {
       "symbol": "ROC1RO9FY9SRFU46",
@@ -234,18 +288,6 @@
       "name": "SMTL GROUP",
       "price": "33.0000",
       "variation": "04.12.2026 17:10"
-    },
-    {
-      "symbol": "TGNROTGNTACNOR8",
-      "name": "S.N.T.G.N. TRANSGAZ S.A.",
-      "price": "84.0000",
-      "variation": "04.12.2026 17:09"
-    },
-    {
-      "symbol": "OILROOILTACNOR9",
-      "name": "OIL TERMINAL S.A.",
-      "price": "0.1310",
-      "variation": "04.12.2026 17:08"
     },
     {
       "symbol": "EFOROEFRIACNOR6",
@@ -278,12 +320,6 @@
       "variation": "04.12.2026 17:02"
     },
     {
-      "symbol": "BVBROBVBAACNOR0",
-      "name": "BURSA DE VALORI BUCURESTI SA",
-      "price": "81.8000",
-      "variation": "04.12.2026 16:57"
-    },
-    {
       "symbol": "WINECY0107600716",
       "name": "PURCARI WINERIES PUBLIC COMPANY LIMITED",
       "price": "20.9000",
@@ -302,34 +338,16 @@
       "variation": "04.12.2026 16:48"
     },
     {
-      "symbol": "COTEROCOTEACNOR7",
-      "name": "CONPET SA",
-      "price": "74.6000",
-      "variation": "04.12.2026 16:47"
-    },
-    {
       "symbol": "ECTROELBOACNOR6",
       "name": "GRUPUL INDUSTRIAL ELECTROCONTACT S.A.",
       "price": "0.0730",
       "variation": "04.12.2026 16:40"
     },
     {
-      "symbol": "BNETROBNETACNOR1",
-      "name": "BITTNET SYSTEMS SA",
-      "price": "0.1055",
-      "variation": "04.12.2026 16:39"
-    },
-    {
       "symbol": "LIONROSIFAACNOR2",
       "name": "LION CAPITAL S.A.",
       "price": "4.8100",
       "variation": "04.12.2026 16:37"
-    },
-    {
-      "symbol": "EVERROSIFBACNOR0",
-      "name": "EVERGENT INVESTMENTS S.A.",
-      "price": "3.5800",
-      "variation": "04.12.2026 16:24"
     },
     {
       "symbol": "BUCVROBUCVACNOR6",
@@ -342,12 +360,6 @@
       "name": "AROBS TRANSILVANIA SOFTWARE",
       "price": "0.7400",
       "variation": "04.12.2026 16:15"
-    },
-    {
-      "symbol": "PPLROPRLAACNOR7",
-      "name": "PROMATERIS S.A.",
-      "price": "7.9000",
-      "variation": "04.12.2026 16:08"
     },
     {
       "symbol": "TBKROTBKAACNOR5",
@@ -372,12 +384,6 @@
       "name": "ARMATURA S.A.",
       "price": "0.5800",
       "variation": "04.12.2026 15:54"
-    },
-    {
-      "symbol": "IARVROIARVACNOR1",
-      "name": "IAR SA Brasov",
-      "price": "28.9000",
-      "variation": "04.12.2026 15:37"
     },
     {
       "symbol": "ALRROALROACNOR0",
@@ -426,12 +432,6 @@
       "name": "AETA S.A.",
       "price": "0.2380",
       "variation": "04.12.2026 13:09"
-    },
-    {
-      "symbol": "NAPORONAPOACNOR0",
-      "name": "SOCIETATEA DE CONSTRUCTII NAPOCA SA",
-      "price": "2.0000",
-      "variation": "04.12.2026 12:40"
     },
     {
       "symbol": "ALTROALTCACNOR1",
